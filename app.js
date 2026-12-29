@@ -1,4 +1,4 @@
-const ASSOCIATE_TAG = "4dat-20";
+const ASSOCIATE_TAG = "4dat05-20";
 const AMAZON_BASE_URL = "https://www.amazon.com";
 const LOG_KEY = "g4rAffiliateClickAudit";
 
